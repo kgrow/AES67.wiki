@@ -4,4 +4,4 @@ Candidates
 * [http://ptpd2.sourceforge.net/ ptpd2]
 * [http://home.mit.bme.hu/~khazy/ptpd/ Hardware assisted PTPd]
 * [http://sourceforge.net/projects/openptp/ Openptp]
-* [http://linuxptp.sourceforge.net/ The Linux PTP Project]
+* [http://linuxptp.sourceforge.net/ The Linux PTP Project (linuxptp)]
