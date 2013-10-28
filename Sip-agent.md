@@ -1,0 +1,1 @@
+See [https://en.wikipedia.org/wiki/List_of_SIP_software#Free_and_open_source_license_2 List of SIP software] on Wikipedia
