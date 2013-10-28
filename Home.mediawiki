@@ -1,0 +1,11 @@
+Welcome to the AES67 wiki!
+
+Mandatory components
+* [[IEEE 1588-2008]]
+* [[RTP]]
+* [[SDP]]
+* [[SIP agent]]
+
+Optional components
+* [[Bonjour]]
+* [[SAP]]
