@@ -1,0 +1,3 @@
+Candidates
+* [https://developer.apple.com/bonjour/ Apple]
+* [http://www.avahi.org/ Avahi]
