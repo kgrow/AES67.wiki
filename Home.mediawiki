@@ -9,3 +9,5 @@ Mandatory components
 Optional components
 * [[Bonjour]]
 * [[SAP]]
+
+[[Licensing]]
