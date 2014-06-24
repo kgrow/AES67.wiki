@@ -1,13 +1,24 @@
-Welcome to the AES67 wiki!
+Welcome to the AES67 open-source reference implementation wiki!
 
-Mandatory components
+==Hardware==
+* [http://beagleboard.org/ BeagleBone]
+
+==Software==
+===Mandatory components===
 * [[IEEE 1588-2008]]
 * [[RTP]]
 * [[SDP]]
 * [[SIP agent]]
 
-Optional components
+===Optional components===
 * [[Bonjour]]
 * [[SAP]]
+
+==Resources==
+* [http://aes67.org/ Development site]
+* [http://aes67.org/wiki/index.php?title=Main_Page Development wiki], login: aes67reader, password: ulqm53ge
+* [https://en.wikipedia.org/wiki/AES67 Wikipedia]
+* [http://www.aes.org/publications/standards/search.cfm?docID=96 Standard]
+* [http://tinyurl.com/aes67gg Google group]
 
 [[Licensing]]
