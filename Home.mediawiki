@@ -2,8 +2,12 @@ Welcome to the AES67 open-source reference implementation wiki!
 
 ==Hardware==
 * [http://beagleboard.org/ BeagleBone]
+* [http://www.freescale.com/webapp/sps/site/taxonomy.jsp?code=K60_ETHERNET_CRYPTO_MCU&cof=0&am=0 Freescale Kinetis K60]
+* [http://arduino.cc/ Arduino]
 
 ==Software==
+* [http://sourceforge.net/projects/aoip/ ACIP interoperability package]
+
 ===Mandatory components===
 * [[IEEE 1588-2008]]
 * [[RTP]]
