@@ -19,10 +19,10 @@ Welcome to the AES67 open-source reference implementation wiki!
 * [[SAP]]
 
 ==Resources==
-* [http://aes67.org/ Development site]
-* [http://aes67.org/wiki/index.php?title=Main_Page Development wiki], login: aes67reader, password: ulqm53ge
-* [https://en.wikipedia.org/wiki/AES67 Wikipedia]
-* [http://www.aes.org/publications/standards/search.cfm?docID=96 Standard]
-* [http://tinyurl.com/aes67gg Google group]
+* [http://aes67.org/ AES67 development site]
+* [http://wiki.aes67.org/wiki/index.php?title=Main_Page AES67 development wiki], login: aes67reader, password: ulqm53ge
+* [https://en.wikipedia.org/wiki/AES67 AES67 on wikipedia]
+* [http://www.aes.org/publications/standards/search.cfm?docID=96 AES67 standard]
+* [http://tinyurl.com/aes67gg AES67 google group]
 
 [[Licensing]]
