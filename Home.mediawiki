@@ -7,6 +7,8 @@ Welcome to the AES67 open-source reference implementation wiki!
 
 ==Software==
 * [http://sourceforge.net/projects/aoip/ ACIP interoperability package]
+* [http://www.uclinux.org/ Uclinux]
+* [http://libevent.org/ Libevent]
 
 ===Mandatory components===
 * [[IEEE 1588-2008]]
