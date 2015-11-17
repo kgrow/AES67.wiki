@@ -20,6 +20,10 @@ Welcome to the AES67 open-source reference implementation wiki!
 * [[Bonjour]]
 * [[SAP]]
 
+===Multifunction implementations===
+AES67 is based on VoIP protocols so open source VoIP implementations are a good place to start when implementing AES67.
+* [http://www.voip-info.org/wiki/view/Open+Source+VOIP+Software Open source directory at Viop-info.org]
+
 ==Resources==
 * [http://medianetworkingalliance.com/ Media Networking Alliance - Promoting adoption of AES67]
 * [http://wiki.aes67.org/wiki/index.php?title=Main_Page AES67 development wiki], login: aes67reader, password: ulqm53ge, '''currently unavailable'''
