@@ -4,6 +4,7 @@ Welcome to the AES67 open-source reference implementation wiki!
 * [http://beagleboard.org/ BeagleBone]
 * [http://www.freescale.com/webapp/sps/site/taxonomy.jsp?code=K60_ETHERNET_CRYPTO_MCU&cof=0&am=0 Freescale Kinetis K60]
 * [http://arduino.cc/ Arduino]
+* [https://www.asus.com/us/Single-Board-Computer/Tinker-Board/ Tinker Board]
 
 ==Software==
 * [http://sourceforge.net/projects/aoip/ ACIP interoperability package]
