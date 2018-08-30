@@ -23,8 +23,9 @@ Welcome to the AES67 open-source reference implementation wiki!
 * [https://amwa-tv.github.io/nmos/branches/master/Implementations.html NMOS]
 
 ===Multifunction implementations===
-AES67 is based on VoIP protocols so open source VoIP implementations are a good place to start when implementing AES67.
+AES67 is based on VoIP and AV protocols so open source VoIP implementations and AV libraries are a good place to start when implementing AES67.
 * [http://www.voip-info.org/wiki/view/Open+Source+VOIP+Software Open source directory at Viop-info.org]
+* [https://gstreamer.freedesktop.org/ gstreamer]
 
 ==Resources==
 * [http://medianetworkingalliance.com/ Media Networking Alliance - Promoting adoption of AES67]
